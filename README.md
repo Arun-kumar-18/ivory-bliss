@@ -1,50 +1,57 @@
 # Ivory Bliss Events
 
-**Plan · Celebrate · Remember**
+### Plan · Celebrate · Remember
 
-A luxury event management website built with **Next.js**, **TypeScript**, and **Tailwind CSS** for **Ivory Bliss Events** — showcasing weddings, birthdays, engagements, baby showers, corporate galas, and private celebrations.
+A luxury event management website designed for **Ivory Bliss Events**, showcasing elegant event planning and memorable celebrations. Built with **Next.js 16, React 19, TypeScript, and Tailwind CSS**, featuring a premium editorial design and responsive user experience.
 
 ---
 
 ## ✨ Features
 
-- **Editorial Luxury Theme**: Deep navy (`#162338`), soft blush (`#F3C6CF`), warm ivory (`#FDFBF7`), and champagne gold (`#C8A46B`) palette with `Playfair Display`, `Plus Jakarta Sans`, and `Great Vibes` typography.
-- **Interactive Hero Carousel**: Multi-slide hero banner (`HeroSection`) with slide controls, pagination dots, and a curved gold-trimmed divider.
-- **Services Grid**: 6-card horizontal showcase (`ServicesSection`) covering *Weddings*, *Birthdays*, *Engagements*, *Baby Showers*, *Corporate Events*, and *Parties & More*.
-- **Special Showcase Banner**: Diagonal navy highlight card (`SpecialShowcaseSection`) paired with a 4-photo event strip and scroll-to-top signature bar.
-- **About & Stats**: Brand story and key milestones (`AboutSection`).
-- **Event Gallery**: Responsive masonry-style photo grid (`GallerySection`) with category hover overlays.
-- **Contact & Booking**: Inquiry form, business hours, embedded Google Map, and direct WhatsApp CTA (`ContactSection` & `WhatsAppButton`).
+- **Luxury Editorial Design** – Elegant navy, blush, ivory, and champagne gold color palette with premium typography.
+- **Interactive Hero Carousel** – Multi-slide hero banner with navigation controls, pagination dots, and a decorative gold-trimmed divider.
+- **Event Services** – Six dedicated service categories:
+  - Weddings
+  - Birthdays
+  - Engagements
+  - Baby Showers
+  - Corporate Events
+  - Parties & More
+- **Special Showcase** – Premium promotional banner with an elegant event photography strip.
+- **About Section** – Brand introduction, story, and business milestones.
+- **Event Gallery** – Responsive masonry-style photo gallery with interactive category overlays.
+- **Contact & Booking** – Inquiry form, business hours, and embedded Google Maps.
+- **WhatsApp Integration** – Direct WhatsApp contact for customer inquiries and bookings.
+- **Responsive Layout** – Optimized experience across desktop, tablet, and mobile devices.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
-- **UI**: [React 19](https://react.dev/) & [Tailwind CSS 3](https://tailwindcss.com/)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Fonts**: `Playfair Display`, `Plus Jakarta Sans`, `Great Vibes` via `next/font/google`
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | React framework and App Router |
+| React 19 | UI development |
+| TypeScript | Type-safe development |
+| Tailwind CSS 3 | Styling and responsive layouts |
+| Google Fonts | Premium typography |
+| Google Maps | Location integration |
+| WhatsApp | Direct customer communication |
 
----
+### Typography
 
-## 🚀 Getting Started
+- Playfair Display
+- Plus Jakarta Sans
+- Great Vibes
 
-1. **Install dependencies**:
-   ```bash
-   npm install
-   ```
+### Color Palette
 
-2. **Run the development server**:
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-3. **Build for production**:
-   ```bash
-   npm run build
-   npm run start
-   ```
+| Color | Hex Code | Usage |
+|---|---|---|
+| Deep Navy | `#162338` | Primary backgrounds |
+| Soft Blush | `#F3C6CF` | Accent elements |
+| Warm Ivory | `#FDFBF7` | Main background |
+| Champagne Gold | `#C8A46B` | Premium highlights |
 
 ---
 
@@ -53,9 +60,9 @@ A luxury event management website built with **Next.js**, **TypeScript**, and **
 ```text
 ivory-bliss/
 ├── app/
-│   ├── globals.css          # Global styles and custom clip-path utilities
-│   ├── layout.tsx           # Root layout, Google Fonts, Navbar, Footer, WhatsAppButton
-│   └── page.tsx             # Home page section composition
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
 ├── components/
 │   ├── Navbar.tsx
 │   ├── HeroSection.tsx
@@ -67,7 +74,7 @@ ivory-bliss/
 │   ├── Footer.tsx
 │   └── WhatsAppButton.tsx
 ├── public/
-│   └── images/              # Event and service photography
+│   └── images/
 ├── next.config.ts
 ├── tailwind.config.ts
 └── package.json
@@ -75,7 +82,88 @@ ivory-bliss/
 
 ---
 
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### 1. Clone the repository
+
+```bash
+git clone <your-repository-url>
+cd ivory-bliss
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### 4. Build for production
+
+```bash
+npm run build
+```
+
+### 5. Run production server
+
+```bash
+npm run start
+```
+
+---
+
 ## 🎨 Customization
 
-- **Contact Details & Map**: Update `WHATSAPP_NUMBER`, `BUSINESS_EMAIL`, `BUSINESS_PHONE`, `BUSINESS_ADDRESS`, and `MAPS_EMBED_URL` in `components/ContactSection.tsx` (and matching details in `components/Footer.tsx`).
-- **Photography**: Replace the images in `public/images/` (`hero-ballroom.jpg`, `service-wedding.jpg`, `service-birthday.jpg`, `service-engagement.jpg`, `service-babyshower.jpg`, `service-corporate.jpg`, `service-party.jpg`) with your own event photos.
+### Contact Information
+
+Update the following constants in `components/ContactSection.tsx`:
+
+- `WHATSAPP_NUMBER`
+- `BUSINESS_EMAIL`
+- `BUSINESS_PHONE`
+- `BUSINESS_ADDRESS`
+- `MAPS_EMBED_URL`
+
+Make sure the corresponding details in `components/Footer.tsx` are updated as well.
+
+### Event Photography
+
+Replace the images inside `public/images/` with your own event photographs.
+
+Suggested image files:
+
+```text
+hero-ballroom.jpg
+service-wedding.jpg
+service-birthday.jpg
+service-engagement.jpg
+service-babyshower.jpg
+service-corporate.jpg
+service-party.jpg
+```
+
+---
+
+## 💎 Brand Identity
+
+**Ivory Bliss Events** brings elegance, creativity, and thoughtful planning together to create unforgettable celebrations.
+
+*Plan beautifully. Celebrate meaningfully. Remember forever.*
+
+---
+
+## 👨‍💻 Developed With
+
+Built with passion using Next.js, TypeScript, React, and Tailwind CSS.
